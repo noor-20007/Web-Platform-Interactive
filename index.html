@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <title>الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين</title>
+    <style>
+        body {
+            font-family: "Cairo", Tahoma, sans-serif;
+            font-size: 20px;
+            line-height: 1.9;
+            background-color: lightgray;
+            color: black;
+            width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 900;
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: blue;
+            border-bottom: 1px solid blue;
+        }
+
+        h3 {
+            font-size: 26px;
+            font-weight: 600;
+            color: green;
+        }
+
+        img {
+            width: 100%;
+        }
+
+        table {
+            border: 1px solid black;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 5px;
+        }
+
+        th {
+            background-color: yellow;
+        }
+
+        pre {
+            background-color: white;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        a {
+            color: red;
+        }
+
+        button {
+            font-family: "Cairo", Tahoma, sans-serif;
+            padding: 8px 15px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        body.dark {
+            background-color: #222;
+            color: white;
+        }
+
+        body.dark h1, body.dark h2, body.dark h3 {
+            color: orange;
+        }
+
+        body.dark h2 {
+            border-bottom: 1px solid orange;
+        }
+
+        body.dark table, body.dark th, body.dark td {
+            border: 1px solid white;
+        }
+
+        body.dark th {
+            background-color: #555;
+        }
+
+        body.dark pre {
+            background-color: black;
+            border: 1px solid white;
+        }
+
+        body.dark a {
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <button id="btn" onclick="changeMode()">الوضع الداكن</button>
+
+    <!-- الترويسة وبيانات الطالب -->
+    <h1>الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين</h1>
+    <p>كيف تساعد نماذج مثل ChatGPT وGemini المبتدئين على فهم أكواد الويب الأساسية</p>
+    <p><strong>اسم الطالب:</strong> نور إبراهيم جلال نقريش</p>
+    <p><strong>الرقم الجامعي:</strong> 2502157</p>
+    <p><strong>المقرر:</strong> تطبيقات الإنترنت والمنصات الإلكترونية – تقرير بحثي مصغر</p>
+    <p><strong>التاريخ:</strong> أكتوبر 2026</p>
+
+    <img src="ai-assistant.png" alt="رسم توضيحي لنافذة كود HTML بجانبها فقاعة محادثة لمساعد ذكاء اصطناعي">
+
+    <hr>
+
+    <!-- أولاً: المقدمة -->
+    <h2>أولاً: المقدمة</h2>
+    <p>
+        يُعرَّف <strong>الذكاء الاصطناعي التوليدي (Generative AI)</strong> بأنه نوع من الذكاء الاصطناعي القادر على إنشاء محتوى جديد كالنصوص والصور والأكواد البرمجية استجابةً لطلبات المستخدم، وقد شهد انتشاراً واسعاً في السنوات الأخيرة. ومن أشهر أمثلته <strong>ChatGPT</strong> من شركة OpenAI، و<strong>Gemini</strong> من شركة Google، و<strong>Claude</strong> من شركة Anthropic.
+    </p>
+    <p>
+        تعتمد هذه الأدوات على ما يُسمى <strong>النماذج اللغوية الكبيرة (Large Language Models)</strong>، وهي نماذج دُرِّبت على كميات ضخمة من النصوص، ومنها أكواد برمجية وشروحات منشورة على الإنترنت؛ مما يجعلها قادرة على قراءة الكود وشرحه واقتراح تعديلات عليه.
+    </p>
+    <p>
+        وتظهر أهمية هذا الموضوع في أن المطور المبتدئ كثيراً ما يواجه أكواداً لا يفهمها، أو رسائل أخطاء غامضة، ولا يجد دائماً من يسأله في الوقت المناسب. وهنا يمكن لأدوات الذكاء الاصطناعي التوليدي أن تؤدي دور <strong>"المعلم المساعد"</strong> المتاح طوال الوقت، الذي يشرح ببساطة ويجيب عن الأسئلة المتكررة دون ملل. ويهدف هذا التقرير إلى عرض كيفية الاستفادة من هذه الأدوات في فهم أكواد الويب الأساسية، مع الانتباه إلى حدودها والطريقة الصحيحة لاستخدامها.
+    </p>
+
+    <!-- ثانياً: عرض الموضوع -->
+    <h2>ثانياً: عرض الموضوع</h2>
+
+    <h3>1. كيف يعمل المساعد الذكي مع الكود؟</h3>
+    <p>
+        يتعامل المستخدم مع هذه الأدوات من خلال واجهة محادثة بسيطة: يكتب سؤالاً أو يلصق جزءاً من الكود، ويطلب منه شيئاً محدداً، ويُسمى هذا الطلب <strong>"الأمر" أو "الموجِّه" (Prompt)</strong>. يحلل النموذج النص المكتوب، ثم يولّد إجابة مناسبة كلمةً كلمة. ولا يحتاج المستخدم إلى أي خبرة سابقة لاستخدام هذه الأدوات؛ إذ يكفي أن يكتب سؤاله باللغة العربية أو الإنجليزية.
+    </p>
+
+    <h3>2. أبرز صور المساعدة التي يقدمها للمبتدئين</h3>
+    <table>
+        <tr>
+            <th>نوع المساعدة</th>
+            <th>مثال على الاستخدام</th>
+        </tr>
+        <tr>
+            <td><b>شرح الكود</b></td>
+            <td>شرح ما يفعله كل سطر في صفحة HTML أو قاعدة CSS بلغة مبسطة.</td>
+        </tr>
+        <tr>
+            <td><b>اكتشاف الأخطاء</b></td>
+            <td>تحديد سبب عدم ظهور صورة أو عدم عمل رابط، واقتراح التصحيح.</td>
+        </tr>
+        <tr>
+            <td><b>توليد أمثلة</b></td>
+            <td>إنشاء مثال لجدول أو نموذج تسجيل لتعلّم طريقة كتابته.</td>
+        </tr>
+        <tr>
+            <td><b>شرح المصطلحات</b></td>
+            <td>توضيح معنى مصطلحات مثل "وسم" (Tag) و"خاصية" (Attribute).</td>
+        </tr>
+        <tr>
+            <td><b>اقتراح تحسينات</b></td>
+            <td>تنظيم الكود، وتحسين سهولة الوصول، واتباع الممارسات الصحيحة.</td>
+        </tr>
+    </table>
+
+    <h3>3. مثال عملي (1): طلب شرح كود HTML بسيط</h3>
+    <p>نفترض أن طالباً مبتدئاً وجد الكود التالي ولم يفهمه، فقام بلصقه في المساعد الذكي وكتب معه الطلب الآتي:</p>
+    <p><strong>الموجِّه الذي كتبه الطالب:</strong> "أنا مبتدئ في HTML، اشرح لي هذا الكود سطراً سطراً بشكل بسيط."</p>
+<pre dir="ltr"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+    &lt;title&gt;صفحتي الأولى&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;مرحباً بكم&lt;/h1&gt;
+    &lt;p&gt;هذه أول صفحة ويب أصممها&lt;/p&gt;
+    &lt;a href="https://github.com"&gt;زوروا GitHub&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    <p>فقدّم المساعد شرحاً قريباً مما يلي:</p>
+    <ul>
+        <li><b>&lt;!DOCTYPE html&gt;</b>: يخبر المتصفح أن هذا المستند مكتوب بلغة HTML الحديثة.</li>
+        <li><b>&lt;html lang="ar" dir="rtl"&gt;</b>: بداية الصفحة، مع تحديد اللغة العربية واتجاه الكتابة من اليمين إلى اليسار.</li>
+        <li><b>&lt;head&gt; و&lt;title&gt;</b>: جزء المعلومات، والعنوان الظاهر في تبويب المتصفح.</li>
+        <li><b>&lt;body&gt;</b>: كل ما بداخله هو المحتوى الذي يراه الزائر.</li>
+        <li><b>&lt;h1&gt;</b>: عنوان رئيسي كبير، و<b>&lt;p&gt;</b>: فقرة نصية عادية.</li>
+        <li><b>&lt;a href="..."&gt;</b>: رابط قابل للنقر، والخاصية href تحدد الموقع الذي ينتقل إليه الزائر.</li>
+    </ul>
+    <p>نلاحظ أن الطالب حصل على شرح فوري ومنظم ومناسب لمستواه، ويستطيع بعد ذلك أن يسأل سؤالاً متابعاً مثل: "ما الفرق بين h1 وh2؟".</p>
+
+    <h3>4. مثال عملي (2): اكتشاف خطأ وتصحيحه</h3>
+    <p>كتب طالب الكود التالي لعرض صورة، لكن الصورة لم تظهر، كما أن النص بعدها ظهر بشكل غير متوقع:</p>
+<pre dir="ltr"><code>&lt;img src="logo.png alt="شعار الموقع"&gt;
+&lt;p&gt;أهلاً بكم في موقعنا&lt;p&gt;</code></pre>
+    <p>وعندما طلب الطالب من المساعد: "لماذا لا تظهر الصورة؟"، وضّح له خطأين:</p>
+    <ul>
+        <li><b>الخطأ الأول:</b> علامة التنصيص التي تُغلق اسم الملف بعد logo.png مفقودة، فاعتبر المتصفح بقية السطر جزءاً من اسم الصورة.</li>
+        <li><b>الخطأ الثاني:</b> وسم إغلاق الفقرة يُكتب &lt;/p&gt; وليس &lt;p&gt;.</li>
+    </ul>
+    <p>ثم عرض الكود الصحيح:</p>
+<pre dir="ltr"><code>&lt;img src="logo.png" alt="شعار الموقع"&gt;
+&lt;p&gt;أهلاً بكم في موقعنا&lt;/p&gt;</code></pre>
+    <p>كما أضاف المساعد أن الخاصية <strong>alt</strong> مهمة لأنها تصف الصورة لمستخدمي قارئات الشاشة، وتظهر بدلاً منها إذا تعذّر تحميلها؛ وهي معلومة لم يسأل عنها الطالب لكنها أفادته.</p>
+
+    <h3>5. نصائح لكتابة موجِّه (Prompt) جيد</h3>
+    <p>تعتمد جودة الإجابة إلى حد كبير على وضوح السؤال، ومن أهم النصائح:</p>
+    <ul>
+        <li><b>كن محدداً واذكر مستواك:</b> مثل "أنا مبتدئ" حتى يكون الشرح مناسباً لك.</li>
+        <li><b>الصق الكود كاملاً:</b> واذكر ما الذي تتوقعه وما الذي يحدث فعلاً.</li>
+        <li><b>اطلب الشرح لا الحل فقط:</b> مثل "اشرح لي سبب الخطأ" بدلاً من "صحّح الكود".</li>
+        <li><b>تابع المحادثة:</b> فيمكنك طلب أمثلة إضافية، أو شرح أبسط أو أكثر تفصيلاً.</li>
+    </ul>
+
+    <h3>6. حدود هذه الأدوات وضوابط استخدامها</h3>
+    <p>على الرغم من فوائد هذه الأدوات، فإنها ليست معصومة من الخطأ، ويجب استخدامها بوعي:</p>
+    <ul>
+        <li><b>قد تخطئ أحياناً:</b> فتقدّم معلومة أو كوداً غير صحيح بأسلوب مقنع؛ لذا يجب تجربة الكود فعلياً ومراجعته من مصادر موثوقة مثل MDN.</li>
+        <li><b>خطر الاعتماد الكامل:</b> إذا نسخ الطالب الحلول دون فهم فلن يكتسب المهارة؛ والأصل أن يحاول بنفسه أولاً، ثم يستعين بالمساعد للشرح.</li>
+        <li><b>الخصوصية والأمان:</b> لا تلصق كلمات مرور أو بيانات شخصية أو مفاتيح سرية داخل المحادثة.</li>
+        <li><b>الالتزام الأكاديمي:</b> يجب احترام تعليمات المقرر بشأن استخدام هذه الأدوات في التكليفات، والإشارة إلى الاستعانة بها عند الحاجة.</li>
+    </ul>
+
+    <h3>7. خلاصة</h3>
+    <p>
+        يمثّل الذكاء الاصطناعي التوليدي <strong>أداة تعليمية قوية</strong> للمبتدئ في تطوير الويب؛ فهو يشرح الأكواد، ويكتشف الأخطاء، ويولّد أمثلة تساعد على الفهم بسرعة وفي أي وقت. لكنه يظل مساعداً لا بديلاً عن التعلم الذاتي والتجربة العملية والرجوع إلى المصادر الرسمية. والمطوّر الناجح هو من يستخدم هذه الأدوات <strong>ليفهم أكثر، لا ليفكر أقل</strong>.
+    </p>
+
+    <!-- ثالثاً: المراجع -->
+    <h2>ثالثاً: المراجع</h2>
+    <ul dir="ltr">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs (Mozilla) – HTML: HyperText Markup Language</a></li>
+        <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools – HTML Tutorial</a></li>
+        <li><a href="https://www.ibm.com/think/topics/generative-ai" target="_blank">IBM – What is Generative AI?</a></li>
+        <li><a href="https://chatgpt.com" target="_blank">OpenAI – ChatGPT</a></li>
+        <li><a href="https://gemini.google.com" target="_blank">Google – Gemini</a></li>
+        <li><a href="https://docs.github.com/en/copilot" target="_blank">GitHub Docs – GitHub Copilot Documentation</a></li>
+        <li><a href="https://survey.stackoverflow.co/2024/ai" target="_blank">Stack Overflow – Developer Survey 2024: AI</a></li>
+    </ul>
+
+
+    <script>
+        alert("مرحباً بك في التقرير! أتمنى لك قراءة ممتعة");
+
+        function changeMode() {
+            var body = document.body;
+            var btn = document.getElementById("btn");
+
+            body.classList.toggle("dark");
+
+            if (body.classList.contains("dark")) {
+                btn.innerHTML = "الوضع الفاتح";
+            } else {
+                btn.innerHTML = "الوضع الداكن";
+            }
+        }
+    </script>
+</body>
+</html>
